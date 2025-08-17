@@ -1,0 +1,1 @@
+To start development, run the ngroktunnel script (see package.json, but must manually type and run in powershell for ngrok auth to work), then run npm start, then scan the QR code on your phone.
